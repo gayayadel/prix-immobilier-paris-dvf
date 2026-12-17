@@ -1,0 +1,39 @@
+{
+  "n_train": 113171,
+  "n_test": 27929,
+  "annee_test": 2025,
+  "metriques": {
+    "baseline_mediane_arrondissement": {
+      "mae_eur": 101964.07148057586,
+      "mediane_erreur_absolue_eur": 51739.800000000076,
+      "mdape_pct": 13.274052711687906,
+      "part_erreur_moins_10pct": 38.955923950016114,
+      "part_erreur_moins_20pct": 67.48182892334133,
+      "r2_log_prix": 0.8889716421166404
+    },
+    "ridge": {
+      "mae_eur": 102968.68071729895,
+      "mediane_erreur_absolue_eur": 52506.32182108739,
+      "mdape_pct": 13.708033227743115,
+      "part_erreur_moins_10pct": 37.60607254108633,
+      "part_erreur_moins_20pct": 67.30996455297361,
+      "r2_log_prix": 0.8874046040054959
+    },
+    "lightgbm_sans_voisins": {
+      "mae_eur": 90174.23641188604,
+      "mediane_erreur_absolue_eur": 46226.21255882204,
+      "mdape_pct": 11.831024253098189,
+      "part_erreur_moins_10pct": 43.28475777865302,
+      "part_erreur_moins_20pct": 72.70578968097676,
+      "r2_log_prix": 0.9061111099910986
+    },
+    "lightgbm_avec_voisins": {
+      "mae_eur": 88899.79824580769,
+      "mediane_erreur_absolue_eur": 45840.57371988331,
+      "mdape_pct": 11.772267618356873,
+      "part_erreur_moins_10pct": 43.560456872784556,
+      "part_erreur_moins_20pct": 73.32521751584375,
+      "r2_log_prix": 0.9073988774025183
+    }
+  }
+}
